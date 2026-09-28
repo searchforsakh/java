@@ -2,7 +2,7 @@ package learn;
 
 public class array {
     public static void main(String[] args) {
-        String[] arrayStrings = new String[3]; // untuk mendeklarasikan tipe data string dan menentukan jumlah indexnya
+        String[] arrayStrings = new String[3]; // object creation statement untuk mendeklarasikan tipe data string dan menentukan jumlah indexnya
         arrayStrings[0] = "sakha";
         arrayStrings[1] = "pratama";
         arrayStrings[2] = "daryl"; 
